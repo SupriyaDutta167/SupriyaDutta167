@@ -15,3 +15,4 @@ jobs:
           plugin_lines: yes
           plugin_lines_sections: base
           repositories_skipped: chromium, elasticsearch, olo
+          filename: metrics-v2.svg
