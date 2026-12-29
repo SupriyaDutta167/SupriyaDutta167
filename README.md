@@ -84,6 +84,7 @@ flowchart LR
 | **Guardian** · 2114 | **Pupil** · max 1390 | **Finalist** | **Champion** |
 
 ### `~/stats`
+![Pull Requests](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3ASupriyaDutta167%2Btype%3Apr&query=%24.total_count&label=Pull%20Requests&style=for-the-badge&color=312e81)
 
 <div align="center">
   <img width="70%" src="https://leetcard.jacoblin.cool/dsupriya167?theme=dark&font=JetBrains%20Mono&ext=contest" alt="LeetCode stats" />
